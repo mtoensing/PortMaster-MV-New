@@ -52,14 +52,14 @@ menu can remap them.
 
 The binary is built from source by `scripts/build-arm64.sh` in
 [mtoensing/sternenfuchs](https://github.com/mtoensing/sternenfuchs) (branch
-`prototype/rg40xx`). It targets aarch64 and needs glibc 2.35 or older at
+`main`). It targets aarch64 and needs glibc 2.35 or older at
 runtime, so build on Ubuntu 22.04 arm64 (CI uses `ubuntu:22.04` on
 `ubuntu-24.04-arm`).
 
 ```bash
 apt-get install -y ca-certificates git curl cmake ninja-build build-essential \
   python3 zip file binutils pkg-config
-git clone -b prototype/rg40xx https://github.com/mtoensing/sternenfuchs.git
+git clone -b main https://github.com/mtoensing/sternenfuchs.git
 cd sternenfuchs
 ./scripts/build-arm64.sh
 ```
